@@ -17,7 +17,7 @@ A Mac app that reads the skills, plugins, hooks, MCP servers, memory, sessions, 
 curl -fsSL https://raw.githubusercontent.com/kushalBanda/skilldesk/main/install.sh | bash
 ```
 
-Or **[download the DMG](https://github.com/kushalBanda/skilldesk/releases/latest)** ([why it says "damaged"](#install))
+Or **[download the DMG](https://github.com/kushalBanda/skilldesk/releases/latest)** 
 
 [Features](#features) · [Agents](#supported-agents) · [Install](#install) · [CLI](#command-line-tool) · [Privacy](#privacy-and-safety)
 
